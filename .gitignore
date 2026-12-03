@@ -1,0 +1,12 @@
+node_modules
+dist
+.output
+.vercel
+.netlify
+.nitro
+.grok
+screenshots
+*.log
+.env
+.env.*
+.DS_Store
